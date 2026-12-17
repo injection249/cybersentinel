@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSentinel | Ethical Hacking Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <header>
+            <pre class="ascii-dragon">
+                <!-- Kali Dragon ASCII Art/Logo -->
+       ,;;;!!!!!!!;;.
+      .:!!!!!!!!!;;;;
+     .:!!!!!!!!!!!;;;
+    .:!!!!!!!!!!!!!;;
+   .:!!!!!!!!!!!!!!!;
+   !!!!!!!!!!!!!!!!!;
+  !!!!!!!!!!!!!!!!!;
+  !!!!!!!!!!!!!!!!!;
+  !!!!!!!!!!!!!!!!!;
+  !!!!!!!!!!!!!!!!!;
+  !!!!!!!!!!!!!!!!!;
+   !!!!!!!!!!!!!!!!
+    !!!!!!!!!!!!!!!!
+     !!!!!!!!!!!!!!
+      !!!!!!!!!!!!
+            </pre>
+            <h1>CyberSentinel Academy</h1>
+        </header>
+
+        <div id="terminal-output">
+            <div class="prompt">root@cybersentinel:~$ <span id="whoami-input">whoami</span></div>
+            <div id="whoami-result">You are an aspiring Ethical Hacker. Welcome to CyberSentinel.</div>
+        </div>
+
+        <section id="game-list">
+            <h2>Available Levels</h2>
+            <div id="levels-container">
+                <!-- Levels populated by JS -->
+            </div>
+        </section>
+
+        <section id="installation">
+            <h2>Installation</h2>
+            <pre><code>
+1. Clone the repo:
+   git clone https://github.com/injection249/cybersentinel.git
+2. Navigate to directory:
+   cd cybersentinel
+3. Run the game:
+   bash core/game_engine.sh
+            </code></pre>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
