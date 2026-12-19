@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# CyberSentinel - Ethical Hacking Academy Game Engine
+# CyberSentinel CTF Games Game Engine
 # Secure Terminal-Based Educational Game with 50 Levels
 #
 # SECURITY NOTES:
@@ -69,8 +69,8 @@ show_banner() {
     clear
     echo -e "${CYAN}"
     echo "╔═══════════════════════════════════════════════════════════╗"
-    echo "║              🛡️  CYBERSENTINEL v1.0                        ║"
-    echo "║         Ethical Hacking Academy - 50 Levels               ║"
+    echo "║              🛡️  CYBERSENTINEL CTF v1.0                     ║"
+    echo "║              CTF Games - 50 Levels                          ║"
     echo "║              Educational Terminal Game                    ║"
     echo "╚═══════════════════════════════════════════════════════════╝"
     echo -e "${NC}"

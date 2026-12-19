@@ -1,4 +1,4 @@
-# 🛡️ CyberSentinel: Ethical Hacking Academy (50 Levels)
+# 🛡️ CyberSentinel CTF Games (50 Levels)
 
 > An open-source, terminal-based educational game designed to teach ethical hacking, Linux administration, and penetration testing fundamentals through 50 progressive levels.
 

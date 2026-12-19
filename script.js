@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const resultElement = document.getElementById('whoami-result');
     const text = "root@cybersentinel:~$ whoami\n" +
                  "Status: Ethical Hacker\n" +
-                 "Academy: CyberSentinel v1.0\n" +
+                 "CTF Games: CyberSentinel v1.0\n" +
                  "Ready for Level 01 initiation.";
 
     let i = 0;
