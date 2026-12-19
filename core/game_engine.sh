@@ -107,7 +107,7 @@ show_level_menu() {
     echo "────────────────────────────────────────────────"
 }
 
-# Run a specific level
+# Run a specific level with retry support
 run_level() {
     local level_num
     level_num=$(validate_level "$1")
@@ -139,18 +139,23 @@ run_level() {
     # Source the level file (sourced scripts are trusted internal files)
     source "$level_file"
 
-    # Execute the level's main function
+    # Level retry loop - keep player in level until they succeed
     if declare -f "level_${level_num}_main" > /dev/null; then
-        "level_${level_num}_main"
-        local result=$?
+        local level_result=1
+        while (( level_result != 0 )); do
+            "level_${level_num}_main"
+            local result=$?
 
-        if (( result == 0 )); then
-            local new_score=$(( score + 1 ))
-            write_score "$new_score"
-            echo -e "${GREEN}🎉 Level $level_num Complete! Score: $new_score/$TOTAL_LEVELS${NC}"
-        else
-            echo -e "${YELLOW}Level $level_num not completed. Try again!${NC}"
-        fi
+            if (( result == 0 )); then
+                local new_score=$(( score + 1 ))
+                write_score "$new_score"
+                echo -e "${GREEN}🎉 Level $level_num Complete! Score: $new_score/$TOTAL_LEVELS${NC}"
+                level_result=0
+            else
+                echo -e "${YELLOW}Incorrect answer. Try again!${NC}"
+                echo -e "${WHITE}Hint: Read the level description carefully and enter the correct flag format CS{LEVEL_${level_NUM}_COMPLETED}${NC}"
+            fi
+        done
     else
         echo -e "${RED}Level $level_num has no main function!${NC}"
         return 1
