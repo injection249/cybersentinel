@@ -43,10 +43,9 @@ cybersentinel/
 │   ├── level_1.sh         # Level 1 challenge
 │   ├── ...                # Levels 2 through 49
 │   └── level_50.sh        # Level 50 final root challenge
-├── web/
-│   ├── index.html         # Interactive web dashboard
-│   ├── style.css          # Kali Linux terminal theme & glassmorphism
-│   └── script.js          # Terminal typing effects & level inspector
+├── index.html             # Interactive web dashboard
+├── style.css              # Kali Linux terminal theme & glassmorphism
+├── script.js              # Terminal typing effects & level inspector
 ├── .nojekyll              # Bypasses Jekyll for GitHub Pages
 └── README.md              # Project documentation
 ```
