@@ -1,0 +1,31 @@
+{
+  "name": "cybersentinel",
+  "version": "1.0.0",
+  "description": "Ethical Hacking Educational Game - 50 progressive levels teaching cybersecurity fundamentals through Bash-based challenges",
+  "main": "core/game_engine.sh",
+  "scripts": {
+    "start": "bash core/game_engine.sh",
+    "level": "bash core/game_engine.sh",
+    "web": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/injection249/cybersentinel.git"
+  },
+  "keywords": [
+    "cybersecurity",
+    "ethical-hacking",
+    "ctf",
+    "bash",
+    "linux",
+    "education",
+    "game",
+    "kali"
+  ],
+  "author": "CyberSentinel Project",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/injection249/cybersentinel/issues"
+  },
+  "homepage": "https://github.com/injection249/cybersentinel#readme"
+}
