@@ -7,7 +7,7 @@ level_19_main() {
     echo -e "${CYAN}Level 19: Cryptography - Vigenere Cipher${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Decrypt a Vigenere cipher encrypted message"
-    echo -e "${WHITER}Hint:${NC} Use the keyword 'KEY' to decrypt the message"
+    echo -e "${WHITE}Hint:${NC} Use the keyword 'KEY' to decrypt the message"
     echo -e "${WHITE}Command:${NC} echo 'ENCODED_MESSAGE' | tr 'A-Z' 'A-Z' | sed 's/./UPPERCASE_PLACEHOLDER/g'"
     echo -e "${WHITE}Vigenere decryption requires keyword${NC}"
     echo ""

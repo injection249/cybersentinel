@@ -7,7 +7,7 @@ level_20_main() {
     echo -e "${CYAN}Level 20: Binary Analysis - XOR Decryption${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Decrypt an XOR-encrypted flag with a single-byte key"
-    echo -e "${WHITER}Hint:${NC} XOR each byte with the key to recover original"
+    echo -e "${WHITE}Hint:${NC} XOR each byte with the key to recover original"
     echo -e "${WHITE}Command:${NC} printf '\\x41\\x42\\x43' | xxd"
     echo -e "${WHITE}XOR with key to find hidden message${NC}"
     echo ""

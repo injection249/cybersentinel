@@ -9,7 +9,7 @@ level_42_main() {
     echo -e "${WHITE}Mission:${NC} Search for specific patterns in binary files using grep"
     echo -e "${WHITE}Hint:${NC} Use 'grep -a' to search binary files for patterns"
     echo -e "${WHITE}Command:${NC} grep -a 'pattern' file.bin"
-    echo -e "${WHITER}Hint:${NC} Look for the pattern in hex output"
+    echo -e "${WHITE}Hint:${NC} Look for the pattern in hex output"
     echo ""
     echo -e "${WHITE}Search binary: ${YELLOW}grep -a 'pattern' file.bin${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

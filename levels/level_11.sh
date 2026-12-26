@@ -7,7 +7,7 @@ level_11_main() {
     echo -e "${CYAN}Level 11: Text Processing - Base64${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Decode the Base64 encrypted flag"
-    echo -e "${WHITER}Hint:${NC} Use 'base64 -d' to decode"
+    echo -e "${WHITE}Hint:${NC} Use 'base64 -d' to decode"
     echo -e "${WHITE}Command:${NC} echo 'Q1M{...}' | base64 -d"
     echo -e "${WHITE}The encrypted flag is: Q1M{encoded_text_here}${NC}"
     echo ""

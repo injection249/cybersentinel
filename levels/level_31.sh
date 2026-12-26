@@ -9,7 +9,7 @@ level_31_main() {
     echo -e "${WHITE}Mission:${NC} Access restricted files using sudo"
     echo -e "${WHITE}Hint:${NC} Use 'sudo' to run commands with root privileges"
     echo -e "${WHITE}Command:${NC} sudo cat /etc/shadow"
-    echo -e "${WHITER}Hint:${NC} Check if sudo access is available"
+    echo -e "${WHITE}Hint:${NC} Check if sudo access is available"
     echo ""
     echo -e "${WHITE}Try sudo: ${YELLOW}sudo cat /etc/shadow${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

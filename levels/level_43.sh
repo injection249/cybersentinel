@@ -9,7 +9,7 @@ level_43_main() {
     echo -e "${WHITE}Mission:${NC} Start and manage system services"
     echo -e "${WHITE}Hint:${NC} Use 'systemctl' to manage services"
     echo -e "${WHITE}Command:${NC} systemctl start ssh"
-    echo -e "${WHITER}Hint:${NC} Check service status"
+    echo -e "${WHITE}Hint:${NC} Check service status"
     echo ""
     echo -e "${WHITE}Start service: ${YELLOW}systemctl start ssh${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

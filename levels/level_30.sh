@@ -9,7 +9,7 @@ level_30_main() {
     echo -e "${WHITE}Mission:${NC} Detect and extract IP addresses from network interfaces"
     echo -e "${WHITE}Hint:${NC} Use 'ifconfig' or 'ip addr' to view network interfaces"
     echo -e "${WHITE}Command:${NC} ifconfig | grep 'inet'"
-    echo -e "${WHITER}Hint:${NC} Look for the inet address in the output"
+    echo -e "${WHITE}Hint:${NC} Look for the inet address in the output"
     echo ""
     echo -e "${WHITE}Detect IP: ${YELLOW}ifconfig | grep 'inet'${NC}"
     read -rp "Enter IP address or type 'hint' for help: " user_input

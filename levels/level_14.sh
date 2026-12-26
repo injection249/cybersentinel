@@ -7,7 +7,7 @@ level_14_main() {
     echo -e "${CYAN}Level 14: Binary Analysis - Hex Patterns${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Search for hex patterns in a binary file"
-    echo -e "${WHITER}Hint:${NC} Use 'xxd' to examine binary and grep for patterns"
+    echo -e "${WHITE}Hint:${NC} Use 'xxd' to examine binary and grep for patterns"
     echo -e "${WHITE}Command:${NC} xxd sample.bin | grep -i '414243'"
     echo -e "${WHITE}Look for ASCII 'ABC' in hex dump${NC}"
     echo ""

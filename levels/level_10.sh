@@ -7,7 +7,7 @@ level_10_main() {
     echo -e "${CYAN}Level 10: Filesystem - Symlink Hunt${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Follow symbolic links to find the flag"
-    echo -e "${WHITER}Hint:${NC} Use 'find' with -type l to find symlinks"
+    echo -e "${WHITE}Hint:${NC} Use 'find' with -type l to find symlinks"
     echo -e "${WHITE}Command:${NC} find / -type l 2>/dev/null | head -10"
     echo -e "${WHITE}Look for broken or hidden symlinks${NC}"
     echo ""

@@ -7,7 +7,7 @@ level_24_main() {
     echo -e "${CYAN}Level 24: Privilege Escalation${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Use sudo to access restricted system files"
-    echo -e "${WHITER}Hint:${NC} Try using 'sudo' to read /etc/shadow or restricted files"
+    echo -e "${WHITE}Hint:${NC} Try using 'sudo' to read /etc/shadow or restricted files"
     echo -e "${WHITE}Command:${NC} sudo cat /etc/hostname 2>/dev/null || echo 'Access denied'"
     echo -e "${WHITE}Look for files only root can read${NC}"
     echo ""

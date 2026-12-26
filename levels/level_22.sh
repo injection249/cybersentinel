@@ -7,7 +7,7 @@ level_22_main() {
     echo -e "${CYAN}Level 22: Network - MAC Discovery${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Discover MAC addresses on the local network"
-    echo -e "${WHITER}Hint:${NC} Use 'arp -a' to find MAC addresses of nearby devices"
+    echo -e "${WHITE}Hint:${NC} Use 'arp -a' to find MAC addresses of nearby devices"
     echo -e "${WHITE}Command:${NC} arp -a"
     echo -e "${WHITE}Look for hardware (MAC) addresses${NC}"
     echo ""

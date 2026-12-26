@@ -9,7 +9,7 @@ level_45_main() {
     echo -e "${WHITE}Mission:${NC} Verify RSA digital signatures"
     echo -e "${WHITE}Hint:${NC} Use 'openssl' to verify RSA signatures"
     echo -e "${WHITE}Command:${NC} openssl dgst -verify key.pem -signature sig.bin file.txt"
-    echo -e "${WHITER}Hint:${NC} Check the signature against the public key"
+    echo -e "${WHITE}Hint:${NC} Check the signature against the public key"
     echo ""
     echo -e "${WHITE}Verify signature: ${YELLOW}openssl dgst -verify key.pem -signature sig.bin file.txt${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

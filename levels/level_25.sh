@@ -7,7 +7,7 @@ level_25_main() {
     echo -e "${CYAN}Level 25: Cryptography - Hash Cracking${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Crack a password hash to reveal the flag"
-    echo -e "${WHITER}Hint:${NC} Use 'hashcat' or 'john' to crack the hash"
+    echo -e "${WHITE}Hint:${NC} Use 'hashcat' or 'john' to crack the hash"
     echo -e "${WHITE}Command:${NC} echo 'hash_value' | hashcat -m 0 -a 0"
     echo -e "${WHITE}Look for common hash formats (MD5, SHA1)${NC}"
     echo ""

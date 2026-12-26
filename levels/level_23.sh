@@ -7,7 +7,7 @@ level_23_main() {
     echo -e "${CYAN}Level 23: Text Processing - Strings${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Use string manipulation to reveal the flag"
-    echo -e "${WHITER}Hint:${NC} Use 'tr', 'cut', or 'sed' to transform text"
+    echo -e "${WHITE}Hint:${NC} Use 'tr', 'cut', or 'sed' to transform text"
     echo -e "${WHITE}Command:${NC} echo 'FLAG_TEXT' | tr 'A-Z' 'a-z'"
     echo -e "${WHITE}Convert text case or extract substrings${NC}"
     echo ""

@@ -7,7 +7,7 @@ level_7_main() {
     echo -e "${CYAN}Level 7: Binary Analysis - Hex${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Search for the flag in a binary file using hex patterns"
-    echo -e "${WHITER}Hint:${NC} Use 'xxd' or 'hexdump' to examine binary content"
+    echo -e "${WHITE}Hint:${NC} Use 'xxd' or 'hexdump' to examine binary content"
     echo -e "${WHITE}Command:${NC} xxd level7_data.bin | grep -i 'CS{'"
     echo -e "${WHITE}Look for ASCII text embedded in binary${NC}"
     echo ""

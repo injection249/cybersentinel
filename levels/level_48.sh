@@ -9,7 +9,7 @@ level_48_main() {
     echo -e "${WHITE}Mission:${NC} Examine and manage cron jobs"
     echo -e "${WHITE}Hint:${NC} Use 'crontab -l' to list cron jobs"
     echo -e "${WHITE}Command:${NC} crontab -l"
-    echo -e "${WHITER}Hint:${NC} Look for scheduled tasks in the output"
+    echo -e "${WHITE}Hint:${NC} Look for scheduled tasks in the output"
     echo ""
     echo -e "${WHITE}List cron jobs: ${YELLOW}crontab -l${NC}"
     read -rp "Enter cron job or type 'hint' for help: " user_input

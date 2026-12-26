@@ -7,7 +7,7 @@ level_12_main() {
     echo -e "${CYAN}Level 12: Network - Packet Analysis${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Analyze the packet capture file for the flag"
-    echo -e "${WHITER}Hint:${NC} Use 'tcpdump' or 'strings' on pcap file"
+    echo -e "${WHITE}Hint:${NC} Use 'tcpdump' or 'strings' on pcap file"
     echo -e "${WHITE}Command:${NC} strings capture.pcap | grep -i 'CS{'"
     echo -e "${WHITE}Look for readable text in network packets${NC}"
     echo ""

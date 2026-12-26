@@ -9,7 +9,7 @@ level_49_main() {
     echo -e "${WHITE}Mission:${NC} Analyze memory dump for hidden information"
     echo -e "${WHITE}Hint:${NC} Use 'strings' on memory dump files to extract data"
     echo -e "${WHITE}Command:${NC} strings memory.dump"
-    echo -e "${WHITER}Hint:${NC} Look for flags or secrets in extracted strings"
+    echo -e "${WHITE}Hint:${NC} Look for flags or secrets in extracted strings"
     echo ""
     echo -e "${WHITE}Analyze memory: ${YELLOW}strings memory.dump${NC}"
     read -rp "Enter finding or type 'hint' for help: " user_input

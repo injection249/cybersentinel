@@ -9,7 +9,7 @@ level_32_main() {
     echo -e "${WHITE}Mission:${NC} Create a new user and search their home directory"
     echo -e "${WHITE}Hint:${NC} Use 'useradd -m' to create a user with home directory"
     echo -e "${WHITE}Command:${NC} useradd -m testuser"
-    echo -e "${WHITER}Hint:${NC} List the home directory contents"
+    echo -e "${WHITE}Hint:${NC} List the home directory contents"
     echo ""
     echo -e "${WHITE}Create user: ${YELLOW}useradd -m testuser${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

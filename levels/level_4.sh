@@ -7,7 +7,7 @@ level_4_main() {
     echo -e "${CYAN}Level 4: Privilege Escalation${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Read the restricted secret file"
-    echo -e "${WHITER}Hint:${NC} Use 'sudo' to gain elevated permissions"
+    echo -e "${WHITE}Hint:${NC} Use 'sudo' to gain elevated permissions"
     echo -e "${WHITE}Command:${NC} sudo cat /etc/secret/flag 2>/dev/null || echo 'Access denied'"
     echo -e "${WHITE}Or try: cat /root/secret.flag 2>/dev/null${NC}"
     echo ""

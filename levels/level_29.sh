@@ -9,7 +9,7 @@ level_29_main() {
     echo -e "${WHITE}Mission:${NC} Recover hidden strings from a disk image file"
     echo -e "${WHITE}Hint:${NC} Use 'strings' to extract printable text from binary data"
     echo -e "${WHITE}Command:${NC} strings disk.img"
-    echo -e "${WHITER}Hint:${NC} Look for flags or clues in the extracted strings"
+    echo -e "${WHITE}Hint:${NC} Look for flags or clues in the extracted strings"
     echo ""
     echo -e "${WHITE}Recover strings: ${YELLOW}strings disk.img${NC}"
     read -rp "Enter recovered flag or type 'hint' for help: " user_input

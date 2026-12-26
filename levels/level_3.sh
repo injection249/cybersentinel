@@ -7,7 +7,7 @@ level_3_main() {
     echo -e "${CYAN}Level 3: Text Processing & Regex${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Find the hidden flag in the text file using regex"
-    echo -e "${WHITER}Hint:${NC} Use 'grep' with pattern to search for flag format"
+    echo -e "${WHITE}Hint:${NC} Use 'grep' with pattern to search for flag format"
     echo -e "${WHITE}Command:${NC} grep -E 'CS\\{[A-Z0-9]+\\}' secrets.txt"
     echo -e "${WHITE}Look for the flag format: CS{...}${NC}"
     echo ""

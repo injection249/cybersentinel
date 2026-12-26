@@ -9,7 +9,7 @@ level_47_main() {
     echo -e "${WHITE}Mission:${NC} Detect wireless networks using available tools"
     echo -e "${WHITE}Hint:${NC} Use wireless tools to scan for networks"
     echo -e "${WHITE}Command:${NC} iwconfig 2>/dev/null || echo 'No wireless interface'"
-    echo -e "${WHITER}Hint:${NC} Look for ESSID and encryption status"
+    echo -e "${WHITE}Hint:${NC} Look for ESSID and encryption status"
     echo ""
     echo -e "${WHITE}Detect wireless: ${YELLOW}iwconfig 2>/dev/null${NC}"
     read -rp "Enter network info or type 'hint' for help: " user_input

@@ -9,7 +9,7 @@ level_46_main() {
     echo -e "${WHITE}Mission:${NC} Test for directory traversal vulnerabilities"
     echo -e "${WHITE}Hint:${NC} Try path traversal payloads like '../etc/passwd'"
     echo -e "${WHITE}Command:${NC} curl 'http://example.com/file=../../etc/passwd'"
-    echo -e "${WHITER}Hint:${NC} Look for system file contents in the response"
+    echo -e "${WHITE}Hint:${NC} Look for system file contents in the response"
     echo ""
     echo -e "${WHITE}Test traversal: ${YELLOW}curl 'http://example.com/file=../../etc/passwd${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

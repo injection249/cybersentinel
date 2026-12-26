@@ -7,7 +7,7 @@ level_6_main() {
     echo -e "${CYAN}Level 6: Web Hacking - SQL Injection${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Test a web input for SQL injection vulnerabilities"
-    echo -e "${WHITER}Hint:${NC} Try input: ' OR '1'='1'--"
+    echo -e "${WHITE}Hint:${NC} Try input: ' OR '1'='1'--"
     echo -e "${WHITE}Command:${NC} sqlmap -u 'http://test-site.com/login' --batch 2>/dev/null | head -5"
     echo -e "${WHITE}Look for error-based injection signs${NC}"
     echo ""

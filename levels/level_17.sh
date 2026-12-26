@@ -7,7 +7,7 @@ level_17_main() {
     echo -e "${CYAN}Level 17: Text Processing - Base64${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Decode a base64 encoded message to find the flag"
-    echo -e "${WHITER}Hint:${NC} Use 'base64 -d' to decode the encoded text"
+    echo -e "${WHITE}Hint:${NC} Use 'base64 -d' to decode the encoded text"
     echo -e "${WHITE}Command:${NC} echo 'Q0xJIGxldmUgS2V5T1xU' | base64 -d"
     echo -e "${WHITE}The encoded flag is: Q0xJIGxldmUgS2V5T1xU${NC}"
     echo ""

@@ -9,7 +9,7 @@ level_37_main() {
     echo -e "${WHITE}Mission:${NC} Examine and modify binary files using hexdump/xxd"
     echo -e "${WHITE}Hint:${NC} Use 'xxd' to view hex dump of binary files"
     echo -e "${WHITE}Command:${NC} xxd example.bin"
-    echo -e "${WHITER}Hint:${NC} Look for patterns in the hex output"
+    echo -e "${WHITE}Hint:${NC} Look for patterns in the hex output"
     echo ""
     echo -e "${WHITE}Hex dump: ${YELLOW}xxd example.bin${NC}"
     read -rp "Enter finding or type 'hint' for help: " user_input

@@ -7,7 +7,7 @@ level_16_main() {
     echo -e "${CYAN}Level 16: Forensics - Disk Images${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Recover readable strings from a disk image"
-    echo -e "${WHITER}Hint:${NC} Use 'strings' on a disk image file to find hidden data"
+    echo -e "${WHITE}Hint:${NC} Use 'strings' on a disk image file to find hidden data"
     echo -e "${WHITE}Command:${NC} strings disk.img | grep -i 'CS{'"
     echo -e "${WHITE}Look for flag format in raw disk data${NC}"
     echo ""

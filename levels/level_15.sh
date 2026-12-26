@@ -7,7 +7,7 @@ level_15_main() {
     echo -e "${CYAN}Level 15: System Administration${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Create a system user and search their home directory"
-    echo -e "${WHITER}Hint:${NC} Use 'useradd' to create a user and 'ls' to explore home dir"
+    echo -e "${WHITE}Hint:${NC} Use 'useradd' to create a user and 'ls' to explore home dir"
     echo -e "${WHITE}Command:${NC} useradd -m sentinel_user && ls /home/sentinel_user/"
     echo -e "${WHITE}Look for hidden files with 'ls -a'${NC}"
     echo ""

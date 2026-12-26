@@ -9,7 +9,7 @@ level_34_main() {
     echo -e "${WHITE}Mission:${NC} Manipulate strings using tr, cut, and other tools"
     echo -e "${WHITE}Hint:${NC} Use 'tr' to delete or translate characters"
     echo -e "${WHITE}Command:${NC} echo 'hello world' | tr -d ' '"
-    echo -e "${WHITER}Hint:${NC} Remove spaces from input"
+    echo -e "${WHITE}Hint:${NC} Remove spaces from input"
     echo ""
     echo -e "${WHITE}Remove spaces: ${YELLOW}echo 'hello world' | tr -d ' '${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

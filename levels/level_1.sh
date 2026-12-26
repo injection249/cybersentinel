@@ -8,7 +8,7 @@ level_1_main() {
     echo -e "${CYAN}Level 1: Filesystem Basics${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Locate the hidden configuration file"
-    echo -e "${WHITER}Hint:${NC} Use 'find' to search for config files in /etc"
+    echo -e "${WHITE}Hint:${NC} Use 'find' to search for config files in /etc"
     echo -e "${WHITE}Command:${NC} find /etc -name '*.conf' 2>/dev/null | head -5"
     echo ""
     read -rp "Enter path found or type 'hint' for help: " user_input

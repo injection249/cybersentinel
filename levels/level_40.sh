@@ -9,7 +9,7 @@ level_40_main() {
     echo -e "${WHITE}Mission:${NC} Decode a Base64 encoded message"
     echo -e "${WHITE}Hint:${NC} Use 'base64 -d' to decode Base64 data"
     echo -e "${WHITE}Command:${NC} echo 'SGVsbG8gV29ybGQ=' | base64 -d"
-    echo -e "${WHITER}Hint:${NC} The decoded message is a greeting"
+    echo -e "${WHITE}Hint:${NC} The decoded message is a greeting"
     echo ""
     echo -e "${WHITE}Decode: ${YELLOW}echo 'SGVsbG8gV29ybGQ=' | base64 -d${NC}"
     read -rp "Enter decoded message or type 'hint' for help: " user_input

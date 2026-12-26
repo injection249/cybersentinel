@@ -9,7 +9,7 @@ level_39_main() {
     echo -e "${WHITE}Mission:${NC} Discover MAC addresses on the local network"
     echo -e "${WHITE}Hint:${NC} Use 'arp -a' to discover MAC addresses"
     echo -e "${WHITE}Command:${NC} arp -a"
-    echo -e "${WHITER}Hint:${NC} Look for hardware addresses in the output"
+    echo -e "${WHITE}Hint:${NC} Look for hardware addresses in the output"
     echo ""
     echo -e "${WHITE}Discover MAC: ${YELLOW}arp -a${NC}"
     read -rp "Enter MAC address or type 'hint' for help: " user_input

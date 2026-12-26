@@ -9,7 +9,7 @@ level_33_main() {
     echo -e "${WHITE}Mission:${NC} Scan for open ports on localhost"
     echo -e "${WHITE}Hint:${NC} Use 'ss' or 'netstat' to list open ports"
     echo -e "${WHITE}Command:${NC} ss -tlnp"
-    echo -e "${WHITER}Hint:${NC} Look for listening ports"
+    echo -e "${WHITE}Hint:${NC} Look for listening ports"
     echo ""
     echo -e "${WHITE}Scan ports: ${YELLOW}ss -tlnp${NC}"
     read -rp "Enter open port or type 'hint' for help: " user_input

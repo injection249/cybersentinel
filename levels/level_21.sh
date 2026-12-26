@@ -7,7 +7,7 @@ level_21_main() {
     echo -e "${CYAN}Level 21: Network - IP Detection${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Detect IP addresses on the local network"
-    echo -e "${WHITER}Hint:${NC} Use 'ifconfig' or 'ip addr' to view network interfaces"
+    echo -e "${WHITE}Hint:${NC} Use 'ifconfig' or 'ip addr' to view network interfaces"
     echo -e "${WHITE}Command:${NC} ifconfig | grep 'inet' | grep -v '127.0.0.1'"
     echo -e "${WHITE}Look for your local IP address${NC}"
     echo ""

@@ -7,7 +7,7 @@ level_18_main() {
     echo -e "${CYAN}Level 18: Network - Port Scanning${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Scan for open ports using netstat or ss"
-    echo -e "${WHITER}Hint:${NC} Use 'ss' or 'netstat' to list listening ports"
+    echo -e "${WHITE}Hint:${NC} Use 'ss' or 'netstat' to list listening ports"
     echo -e "${WHITE}Command:${NC} ss -tlnp"
     echo -e "${WHITE}Look for listening ports on common services${NC}"
     echo ""

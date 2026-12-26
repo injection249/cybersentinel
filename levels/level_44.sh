@@ -9,7 +9,7 @@ level_44_main() {
     echo -e "${WHITE}Mission:${NC} Configure and examine network interfaces"
     echo -e "${WHITE}Hint:${NC} Use 'ifconfig' or 'ip addr' to view interface settings"
     echo -e "${WHITE}Command:${NC} ifconfig"
-    echo -e "${WHITER}Hint:${NC} Look for interface status and IP addresses"
+    echo -e "${WHITE}Hint:${NC} Look for interface status and IP addresses"
     echo ""
     echo -e "${WHITE}Check interfaces: ${YELLOW}ifconfig${NC}"
     read -rp "Enter interface info or type 'hint' for help: " user_input

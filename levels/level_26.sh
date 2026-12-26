@@ -7,7 +7,7 @@ level_26_main() {
     echo -e "${CYAN}Level 26: Network - DNS Enumeration${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Enumerate DNS records using dig or nslookup"
-    echo -e "${WHITER}Hint:${NC} Use 'dig' to query DNS records for a domain"
+    echo -e "${WHITE}Hint:${NC} Use 'dig' to query DNS records for a domain"
     echo -e "${WHITE}Command:${NC} dig example.com ANY"
     echo -e "${WHITE}Look for all DNS record types${NC}"
     echo ""

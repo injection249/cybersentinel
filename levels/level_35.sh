@@ -9,7 +9,7 @@ level_35_main() {
     echo -e "${WHITE}Mission:${NC} Crack a password hash using hashcat or similar tools"
     echo -e "${WHITE}Hint:${NC} Use hashcat to crack common password hashes"
     echo -e "${WHITE}Command:${NC} hashcat -m 0 hash.txt wordlist.txt"
-    echo -e "${WHITER}Hint:${NC} Try common passwords like 'password' or '123456'"
+    echo -e "${WHITE}Hint:${NC} Try common passwords like 'password' or '123456'"
     echo ""
     echo -e "${WHITE}Crack hash: ${YELLOW}hashcat -m 0 hash.txt wordlist.txt${NC}"
     read -rp "Enter cracked password or type 'hint' for help: " user_input

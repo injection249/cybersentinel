@@ -9,7 +9,7 @@ level_36_main() {
     echo -e "${WHITE}Mission:${NC} Test for SQL injection vulnerabilities"
     echo -e "${WHITE}Hint:${NC} Try SQL injection payloads like 'OR 1=1'"
     echo -e "${WHITE}Command:${NC} curl 'http://example.com?id='\\''OR+1%3D1%27--'"
-    echo -e "${WHITER}Hint:${NC} Look for SQL error messages in the response"
+    echo -e "${WHITE}Hint:${NC} Look for SQL error messages in the response"
     echo ""
     echo -e "${WHITE}Test injection: ${YELLOW}curl 'http://example.com?id='\\''OR+1%3D1%27--${NC}"
     read -rp "Enter result or type 'hint' for help: " user_input

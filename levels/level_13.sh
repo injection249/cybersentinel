@@ -7,7 +7,7 @@ level_13_main() {
     echo -e "${CYAN}Level 13: Web Hacking - SQL Injection${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Test a web page for SQL injection vulnerability"
-    echo -e "${WHITER}Hint:${NC} Try injecting 'OR 1=1' or \"' OR '1'='1'--"
+    echo -e "${WHITE}Hint:${NC} Try injecting 'OR 1=1' or \"' OR '1'='1'--"
     echo -e "${WHITE}Command:${NC} curl -s 'http://example.com/page?id='\"\"
     echo -e "${WHITE}Look for SQL error messages in the response${NC}"
     echo ""

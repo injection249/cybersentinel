@@ -7,7 +7,7 @@ level_8_main() {
     echo -e "${CYAN}Level 8: System Administration${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Create a user and find their hidden flag"
-    echo -e "${WHITER}Hint:${NC} Use 'useradd' to create a user, then look in their home"
+    echo -e "${WHITE}Hint:${NC} Use 'useradd' to create a user, then look in their home"
     echo -e "${WHITE}Command:${NC} useradd -m hacker && find /home/hacker -type f 2>/dev/null"
     echo -e "${WHITE}Look for flag files in user home directories${NC}"
     echo ""

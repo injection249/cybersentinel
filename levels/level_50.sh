@@ -9,7 +9,7 @@ level_50_main() {
     echo -e "${WHITE}Mission:${NC} Complete the final CyberSentinel challenge"
     echo -e "${WHITE}Hint:${NC} This is the final level - review all previous concepts"
     echo -e "${WHITE}Command:${NC} echo 'Congratulations on completing CyberSentinel!'"
-    echo -e "${WHITER}Hint:${NC} All previous level concepts reviewed"
+    echo -e "${WHITE}Hint:${NC} All previous level concepts reviewed"
     echo ""
     echo -e "${WHITE}Final challenge: ${YELLOW}echo 'Congratulations on completing CyberSentinel!'${NC}"
     read -rp "Enter completion message or type 'hint' for help: " user_input

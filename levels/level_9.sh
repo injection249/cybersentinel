@@ -7,7 +7,7 @@ level_9_main() {
     echo -e "${CYAN}Level 9: Forensics - File Recovery${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Recover the deleted flag from disk image"
-    echo -e "${WHITER}Hint:${NC} Use 'strings' to extract text from binary image"
+    echo -e "${WHITE}Hint:${NC} Use 'strings' to extract text from binary image"
     echo -e "${WHITE}Command:${NC} strings disk.img | grep 'CS{'"
     echo -e "${WHITE}Look for readable text in binary data${NC}"
     echo ""

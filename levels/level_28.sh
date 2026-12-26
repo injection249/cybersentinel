@@ -9,7 +9,7 @@ level_28_main() {
     echo -e "${WHITE}Mission:${NC} Decrypt the XOR-encrypted message using a single-byte key"
     echo -e "${WHITE}Hint:${NC} XOR each byte with a key value between 0-255"
     echo -e "${WHITE}Command:${NC} echo '0x4a4f4f4b' | xxd -r -p"
-    echo -e "${WHITER}Hint:${NC} Try XOR keys from 1 to 255"
+    echo -e "${WHITE}Hint:${NC} Try XOR keys from 1 to 255"
     echo ""
     echo -e "${WHITE}XOR encrypted: ${YELLOW}0x4a4f4f4b${NC}"
     read -rp "Enter decrypted message or type 'hint' for help: " user_input

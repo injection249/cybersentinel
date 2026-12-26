@@ -9,7 +9,7 @@ level_38_main() {
     echo -e "${WHITE}Mission:${NC} Monitor and manage running processes"
     echo -e "${WHITE}Hint:${NC} Use 'ps' to list processes"
     echo -e "${WHITE}Command:${NC} ps aux"
-    echo -e "${WHITER}Hint:${NC} Look for specific processes"
+    echo -e "${WHITE}Hint:${NC} Look for specific processes"
     echo ""
     echo -e "${WHITE}List processes: ${YELLOW}ps aux${NC}"
     read -rp "Enter process or type 'hint' for help: " user_input

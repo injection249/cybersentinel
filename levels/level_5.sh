@@ -7,7 +7,7 @@ level_5_main() {
     echo -e "${CYAN}Level 5: Cryptography - Caesar Cipher${NC}"
     echo -e "${CYAN}========================================${NC}"
     echo -e "${WHITE}Mission:${NC} Decrypt the Caesar cipher text to find the flag"
-    echo -e "${WHITER}Hint:${NC} Shift each letter back by 3 positions"
+    echo -e "${WHITE}Hint:${NC} Shift each letter back by 3 positions"
     echo -e "${WHITE}Command:${NC} echo 'KHOOR ZRUOG' | tr 'A-Za-z' 'N-ZA-Mn-za-m'"
     echo -e "${WHITE}The encrypted text is: KHOOR ZRUOG${NC}"
     echo ""
